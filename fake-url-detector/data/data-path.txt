@@ -1,0 +1,14 @@
+Yout will find the data at kaggle. Use this for reference -
+
+""
+import kagglehub
+
+# Download latest version
+path = kagglehub.dataset_download("hassaanmustafavi/phishing-urls-dataset")
+
+print("Path to dataset files:", path)
+""
+
+or
+
+https://www.kaggle.com/datasets/hassaanmustafavi/phishing-urls-dataset

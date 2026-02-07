@@ -1,0 +1,2 @@
+in this folder, after running the /src/train.py file the trained model are saved.
+After saving the model you will use the model for fake URL predections.
